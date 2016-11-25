@@ -27,7 +27,7 @@ git clone https://github.com/arkecosystem/ark-node.git
 cd ark-node
 ```
 
-Install PostgreSQL (version 9.5.2)
+Install PostgreSQL (version tested 9.5.2, but any recent version should do)
 
 ```
 sudo apt-get install -y postgresql postgresql-contrib
@@ -35,12 +35,8 @@ sudo -u postgres createuser --createdb --password $USER
 createdb ark_testnet
 ```
 
-Install Node.js (version 0.12.x) + npm:
+Install Node.js (version tested 6.9.1 but any recent version should do) + npm from https://nodejs.org/en/
 
-```
-curl -sL https://deb.nodesource.com/setup_0.12 | sudo -E bash -
-sudo apt-get install -y nodejs
-```
 
 Install grunt-cli (globally):
 
@@ -57,7 +53,7 @@ npm install
 ### Configure ark-node
 
 1. edit config.testnet.json
-2. insert in forging.secrets the passphrase of the delegate account
+2. insert under forging.secrets the passphrase of the delegate account
 
 ### Start arknode
 
