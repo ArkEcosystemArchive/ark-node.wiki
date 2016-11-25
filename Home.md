@@ -30,7 +30,7 @@ cd ark-node
 Install PostgreSQL (version tested 9.5.2, but any recent version should do)
 
 ```
-sudo apt-get install -y postgresql postgresql-contrib
+sudo apt-get install -y postgresql postgresql-contrib libpq-dev
 sudo -u postgres createuser --createdb --password $USER
 createdb ark_testnet
 ```
